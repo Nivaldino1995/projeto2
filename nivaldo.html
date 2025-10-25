@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Portfólio</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <section class="sobre">
+            <h2>Cadastre seu Portfólio</h2>
+            <form action="salvar.php" method="POST" enctype="multipart/form-data">
+                <label>Nome:</label>
+                <input type="text" name="nome" required><br>
+
+                <label>Descrição:</label>
+                <textarea name="descricao" required></textarea><br>
+
+                <label>Foto:</label>
+                <input type="file" name="foto"><br>
+
+                <label>E-mail:</label>
+                <input type="email" name="email"><br>
+
+                <label>Curso:</label>
+                <input type="text" name="curso"><br>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
